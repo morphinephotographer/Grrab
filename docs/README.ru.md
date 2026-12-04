@@ -1,9 +1,10 @@
-<p align="center"><img src="../assets/AppIcon.png" width="160" alt="Grrab app icon"></p>
 <h1 align="center">Grrab</h1>
 <p align="center">Текст из любого места экрана. Локально.</p>
 <p align="center">macOS 14+ · Apple silicon · Swift · MIT</p>
 
 [English](../README.md) · [Українська](README.uk.md) · **Русский**
+
+> Статус публикации: код и документация доступны. Иконка и DMG/ZIP ещё не загружены. Для завершения `scripts/build.sh` требуется `assets/AppIcon.png` из исходного проекта.
 
 ## Копируйте текст из любого места на экране
 

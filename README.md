@@ -1,9 +1,10 @@
-<p align="center"><img src="assets/AppIcon.png" width="160" alt="Grrab app icon"></p>
 <h1 align="center">Grrab</h1>
 <p align="center">Grab text anywhere. Keep it local.</p>
 <p align="center">macOS 14+ · Apple silicon · Swift · MIT</p>
 
 **English** · [Українська](docs/README.uk.md) · [Русский](docs/README.ru.md)
+
+> Publication status: source and documentation are available. The app icon asset and downloadable DMG/ZIP have not been uploaded yet. `scripts/build.sh` requires `assets/AppIcon.png` from the original project before it can complete.
 
 ## Copy text from anywhere on your screen
 
