@@ -21,9 +21,9 @@ Hold **Option**, drag over an area and release: Grrab recognizes the text and co
 
 ## Install
 
-Download **Grrab-0.5.0.dmg** from [Releases](https://github.com/morphinephotographer/Grrab/releases), open it and drag **Grrab.app** into **Applications**. A ZIP with the application and source is also provided with the release.
+Download **Grrab-0.5.1.dmg** from [Releases](https://github.com/morphinephotographer/Grrab/releases), open it and drag **Grrab.app** into **Applications**. A ZIP with the application and source is also provided with the release.
 
-Requires **macOS 14 or later**. The distributed 0.5.0 build is for **Apple silicon**. It is ad hoc signed and is not notarized with an Apple Developer ID. macOS may require approval in **System Settings → Privacy & Security** before the first launch. Only approve a build whose source you trust.
+Requires **macOS 14 or later**. The distributed 0.5.1 build is for **Apple silicon**. It is ad hoc signed and is not notarized with an Apple Developer ID. macOS may require approval in **System Settings → Privacy & Security** before the first launch. Only approve a build whose source you trust.
 
 Allow **Screen Recording** to read the selected screen area and **Accessibility** to detect the Option-drag gesture. After replacing an ad hoc build, macOS may require granting these permissions again. Run one version at a time.
 
@@ -62,4 +62,4 @@ The internal bundle identifier `com.morphine.grab` and executable name `Grab` pr
 
 ## License
 
-[MIT](LICENSE) © 2026 Sergey Dorodnykh.
+[MIT](LICENSE) © 2026 morphinephotographer.

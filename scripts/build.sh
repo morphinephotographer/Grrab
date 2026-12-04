@@ -9,7 +9,7 @@ mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 cp .build/Grab "$app/Contents/MacOS/Grab"
 /usr/bin/python3 - "$app/Contents/Info.plist" <<'PY'
 import plistlib,sys
-p = {'CFBundleIdentifier':'com.morphine.grab','CFBundleName':'Grrab','CFBundleDisplayName':'Grrab','CFBundleExecutable':'Grab','CFBundlePackageType':'APPL','CFBundleInfoDictionaryVersion':'6.0','CFBundleShortVersionString':'0.5.0','CFBundleVersion':'8','LSMinimumSystemVersion':'14.0','LSUIElement':True,'NSHighResolutionCapable':True,'NSPrincipalClass':'NSApplication','CFBundleIconFile':'AppIcon','LSApplicationCategoryType':'public.app-category.productivity','NSScreenCaptureUsageDescription':'Grrab recognizes text on the display you select. Screen images stay in memory and are not saved or uploaded.'}
+p = {'CFBundleIdentifier':'com.morphine.grab','CFBundleName':'Grrab','CFBundleDisplayName':'Grrab','CFBundleExecutable':'Grab','CFBundlePackageType':'APPL','CFBundleInfoDictionaryVersion':'6.0','CFBundleShortVersionString':'0.5.1','CFBundleVersion':'9','LSMinimumSystemVersion':'14.0','LSUIElement':True,'NSHighResolutionCapable':True,'NSPrincipalClass':'NSApplication','CFBundleIconFile':'AppIcon','LSApplicationCategoryType':'public.app-category.productivity','NSScreenCaptureUsageDescription':'Grrab recognizes text on the display you select. Screen images stay in memory and are not saved or uploaded.'}
 with open(sys.argv[1],'wb') as f: plistlib.dump(p,f)
 PY
 swift scripts/make-icon.swift "$app/Contents/Resources"
